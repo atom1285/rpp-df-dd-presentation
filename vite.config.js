@@ -3,7 +3,7 @@ import { copyFileSync, mkdirSync } from 'fs'
 import { resolve } from 'path'
 
 export default defineConfig({
-  base: './',
+  base: '/rpp-df-dd-presentation/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
